@@ -1,0 +1,93 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Roundcube image (roundcube/roundcubemail
+    # on Docker Hub, the project's own image; OCI
+    # source label points at
+    # github.com/roundcube/roundcubemail-docker),
+    # version-pinned to 1.7.7-apache for amd64 and
+    # arm64 (verified from the registry index; the
+    # rolling latest-apache tag resolves to the
+    # identical index digest), not latest. The apache
+    # variant serves HTTP itself on port 80, so no
+    # separate web server container is needed.
+    image: roundcube/roundcubemail:1.7.7-apache
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # /var/roundcube/db holds the local SQLite
+      # database (user metadata, contacts, settings).
+      # Mounting the TOS data folder keeps it across
+      # restarts and upgrades. An empty folder is
+      # safe: the entrypoint creates and initializes
+      # the database on first start (verified live).
+      # Upstream does not recommend SQLite for
+      # production; that is disclosed in the .lang.
+      - /Volume1/DockerAppData/__APP_ID__/data/db:/var/roundcube/db
+      # /var/roundcube/config holds additional config
+      # files: the image entrypoint includes every
+      # *.php file there after its own generated
+      # config, so values set there override the
+      # environment defaults. The command below seeds
+      # mail-server.php there on first start; the user
+      # edits it to point at their own IMAP/SMTP mail
+      # server and restarts. The generated DES key
+      # (.des_key, see the command below) also lives
+      # here. Roundcube is a webmail client, not a
+      # mail server: a mail server of your own is
+      # required before anyone can log in to a mailbox
+      # (see the .lang).
+      - /Volume1/DockerAppData/__APP_ID__/data/config:/var/roundcube/config
+    # Webmail port only (80 inside the container,
+    # Apache + PHP in the one container).
+    ports:
+      - "18173:80"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Local SQLite database in /var/roundcube/db
+      # (the image default; pinned explicitly so no
+      # external database is ever expected). The
+      # IMAP/SMTP hosts are NOT fixed here: they are
+      # set by the user in data/config/mail-server.php
+      # (seeded on first start), which the entrypoint
+      # includes after its generated config.
+      - ROUNDCUBEMAIL_DB_TYPE=sqlite
+    # No credential is packaged: users sign in with
+    # their own mailbox username and password, checked
+    # against their IMAP server. The one secret
+    # Roundcube itself needs is the DES encryption
+    # key; the image would generate a fresh one into
+    # the container filesystem on every recreation
+    # (invalidating encrypted session data), so this
+    # command generates a random 24-hex-char key on
+    # first start, saves it as .des_key (mode 600) in
+    # the TOS data folder, exports it as
+    # ROUNDCUBEMAIL_DES_KEY and reuses it on later
+    # starts. It also seeds mail-server.php with
+    # commented examples if absent (never overwriting
+    # the user's edits), then execs the image's own
+    # entrypoint script unchanged.
+    command: ["sh", "-c", "mkdir -p /var/roundcube/db /var/roundcube/config; if [ ! -s /var/roundcube/config/.des_key ]; then head -c 12 /dev/urandom | od -An -tx1 | tr -d ' \\n' > /var/roundcube/config/.des_key && chmod 600 /var/roundcube/config/.des_key; fi; ROUNDCUBEMAIL_DES_KEY=$$(cat /var/roundcube/config/.des_key); export ROUNDCUBEMAIL_DES_KEY; if [ ! -e /var/roundcube/config/mail-server.php ]; then printf '%s\\n' '<?php' '// Roundcube mail server settings. Edit the hosts below to point at' '// your own IMAP/SMTP mail server, then restart the app.' '// Examples: ssl://mail.example.com:993 and tls://mail.example.com:587' '$$config[\"imap_host\"] = \"localhost:143\";' '$$config[\"smtp_host\"] = \"localhost:587\";' '$$config[\"smtp_user\"] = \"%u\";' '$$config[\"smtp_pass\"] = \"%p\";' > /var/roundcube/config/mail-server.php; fi; exec /docker-entrypoint.sh apache2-foreground"]
+    # The connection is plain HTTP and Roundcube
+    # handles your mail credentials and messages, so
+    # use it only on a trusted LAN and never expose
+    # it to the internet (see the .lang, disclosed in
+    # all 26 languages).
+    healthcheck:
+      # The image ships no HEALTHCHECK, so the compose
+      # probes / with the image's PHP CLI; / answers
+      # 200 with the login page once Apache is up,
+      # before any login. Verified live: exit 0
+      # against the running server, exit 1 against a
+      # wrong port.
+      test: ["CMD-SHELL", "php -r 'exit(@file_get_contents(\"http://127.0.0.1/\") === false ? 1 : 0);'"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 18173
+    protocol: http

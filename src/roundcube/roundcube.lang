@@ -1,0 +1,138 @@
+# ============================================================
+# Multilingual file for the Roundcube TOS 7 Docker application.
+# File name MUST be: roundcube.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube 是运行在您的 TerraMaster NAS 上的 Web 邮件客户端，全部在单个容器内。基于官方 roundcube/roundcubemail 容器镜像打包（GPL-3.0-or-later）。它是客户端而非邮件服务器：您需要自己的 IMAP/SMTP 邮件服务器，在应用数据文件夹的 data/config/mail-server.php 中设置后重启。使用您的邮箱用户名和密码登录；不预置任何账户。设置和本地 SQLite 数据库（上游不建议用于生产环境）保存在应用数据文件夹中。它使用明文 HTTP 并处理您的邮件凭据，请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 270 MB。"
+
+[zh-hk]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube 是運行在您的 TerraMaster NAS 上的 Web 郵件用戶端，全部在單個容器內。基於官方 roundcube/roundcubemail 容器映像打包（GPL-3.0-or-later）。它是用戶端而非郵件伺服器：您需要自己的 IMAP/SMTP 郵件伺服器，在應用程式資料夾的 data/config/mail-server.php 中設定後重新啟動。使用您的郵箱使用者名稱和密碼登入；不預置任何帳戶。設定和本機 SQLite 資料庫（上游不建議用於生產環境）保存在應用程式資料夾中。它使用明文 HTTP 並處理您的郵件憑據，請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 270 MB。"
+
+[en-us]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube is a webmail client on your TerraMaster NAS, in a single container. Packaged from the official roundcube/roundcubemail container image (GPL-3.0-or-later). It is a client, not a mail server: you need your own IMAP/SMTP mail server, set in data/config/mail-server.php in the app data folder, then restart. Sign in with your mailbox username and password; no account is packaged. Settings and the local SQLite database (not recommended by upstream for production) stay in the app data folder. It serves plain HTTP and handles your mail credentials, so use it only on a trusted LAN and never expose it to the internet. First download about 270 MB."
+
+[ko-kr]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube는 TerraMaster NAS에서 단일 컨테이너로 실행되는 웹메일 클라이언트입니다. 공식 roundcube/roundcubemail 컨테이너 이미지(GPL-3.0-or-later)로 패키징되었습니다. 메일 서버가 아닌 클라이언트이므로 자체 IMAP/SMTP 메일 서버가 필요하며, 앱 데이터 폴더의 data/config/mail-server.php에서 설정한 뒤 다시 시작하십시오. 메일함 사용자 이름과 비밀번호로 로그인합니다. 사전 설정된 계정은 없습니다. 설정과 로컬 SQLite 데이터베이스(업스트림은 프로덕션 사용을 권장하지 않음)는 앱 데이터 폴더에 보관됩니다. 평문 HTTP로 제공되며 메일 자격 증명을 다루므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 첫 다운로드는 약 270 MB입니다."
+
+[ja-jp]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube は TerraMaster NAS 上の単一コンテナで動く Web メールクライアントです。公式 roundcube/roundcubemail コンテナイメージ（GPL-3.0-or-later）でパッケージングされています。メールサーバではなくクライアントのため、接続先の IMAP/SMTP メールサーバが別途必要です。アプリのデータフォルダ内の data/config/mail-server.php で設定して再起動してください。ログインはメールボックスのユーザー名とパスワードで行い、事前に用意されたアカウントはありません。設定とローカル SQLite データベース（上流は本番利用を推奨していません）はアプリのデータフォルダに保存されます。平文 HTTP で提供され、メールの認証情報を扱うため、信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。初回ダウンロードは約 270 MB です。"
+
+[de-de]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube ist ein Webmail-Client auf Ihrem TerraMaster NAS in einem einzigen Container. Gepackt aus dem offiziellen roundcube/roundcubemail-Container-Image (GPL-3.0-or-later). Es ist ein Client, kein Mailserver: Sie brauchen einen eigenen IMAP/SMTP-Mailserver, einzustellen in data/config/mail-server.php im App-Datenordner, dann neu starten. Melden Sie sich mit Ihrem Postfach-Benutzernamen und Passwort an; kein Konto ist vorinstalliert. Einstellungen und die lokale SQLite-Datenbank (von Upstream nicht für Produktion empfohlen) bleiben im App-Datenordner. Es läuft über unverschlüsseltes HTTP und verarbeitet Ihre Mail-Zugangsdaten: nur im vertrauenswürdigen LAN verwenden, niemals dem Internet aussetzen. Erster Download etwa 270 MB."
+
+[fr-fr]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube est un client de messagerie web sur votre NAS TerraMaster, dans un seul conteneur. Packagé à partir de l'image de conteneur officielle roundcube/roundcubemail (GPL-3.0-or-later). C'est un client, pas un serveur de messagerie : il vous faut votre propre serveur IMAP/SMTP, à définir dans data/config/mail-server.php du dossier de données, puis redémarrer. Connectez-vous avec le nom d'utilisateur et le mot de passe de votre boîte mail ; aucun compte n'est préinstallé. Les réglages et la base SQLite locale (non recommandée par l'amont pour la production) restent dans le dossier de données. En HTTP en clair, il manipule vos identifiants de messagerie : réseau local de confiance uniquement, ne l'exposez jamais à Internet. Premier téléchargement d'environ 270 Mo."
+
+[it-it]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube è un client webmail sul tuo NAS TerraMaster, in un singolo container. Pacchettizzato dall'immagine container ufficiale roundcube/roundcubemail (GPL-3.0-or-later). È un client, non un server di posta: ti serve un tuo server IMAP/SMTP, da impostare in data/config/mail-server.php nella cartella dati dell'app, poi riavvia. Accedi con nome utente e password della tua casella di posta; nessun account è preinstallato. Impostazioni e database SQLite locale (non consigliato a monte per la produzione) restano nella cartella dati dell'app. Usa HTTP in chiaro e gestisce le tue credenziali di posta: solo LAN fidata, non esporlo mai a Internet. Primo download circa 270 MB."
+
+[es-es]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube es un cliente de correo web en tu NAS TerraMaster, en un solo contenedor. Empaquetado desde la imagen de contenedor oficial roundcube/roundcubemail (GPL-3.0-or-later). Es un cliente, no un servidor de correo: necesitas tu propio servidor IMAP/SMTP, configurado en data/config/mail-server.php en la carpeta de datos de la app, y luego reiniciar. Inicia sesión con el usuario y la contraseña de tu buzón; no hay ninguna cuenta preinstalada. Los ajustes y la base de datos SQLite local (no recomendada por el proyecto para producción) se quedan en la carpeta de datos de la app. Usa HTTP sin cifrar y maneja tus credenciales de correo: solo en una LAN de confianza, nunca lo expongas a Internet. Primera descarga de unos 270 MB."
+
+[hu-hu]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "A Roundcube egy webmail-kliens a TerraMaster NAS-án, egyetlen konténerben. A hivatalos roundcube/roundcubemail konténerképből csomagolva (GPL-3.0-or-later). Kliens, nem levelezőkiszolgáló: saját IMAP/SMTP levelezőkiszolgálóra van szüksége, amelyet az alkalmazás adatmappájában lévő data/config/mail-server.php fájlban állít be, majd újraindít. Jelentkezzen be postafiókja felhasználónevével és jelszavával; előre telepített fiók nincs. A beállítások és a helyi SQLite-adatbázis (a fejlesztők nem ajánlják éles használatra) az alkalmazás adatmappájában maradnak. Titkosítatlan HTTP-t használ és a levelezési hitelesítő adatait kezeli: csak megbízható LAN-on használja, soha ne tegye ki az internetnek. Az első letöltés körülbelül 270 MB."
+
+[pl-pl]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube to klient poczty internetowej na Twoim NAS TerraMaster, w jednym kontenerze. Spakowano z oficjalnego obrazu kontenera roundcube/roundcubemail (GPL-3.0-or-later). To klient, a nie serwer poczty: potrzebujesz własnego serwera IMAP/SMTP, ustawianego w data/config/mail-server.php w folderze danych aplikacji, a następnie uruchom ponownie. Zaloguj się nazwą użytkownika i hasłem swojej skrzynki; żadne konto nie jest wstępnie zainstalowane. Ustawienia i lokalna baza SQLite (niezalecana przez twórców do produkcji) pozostają w folderze danych aplikacji. Działa przez niezaszyfrowane HTTP i obsługuje Twoje dane logowania do poczty: tylko zaufana sieć LAN, nigdy nie wystawiaj go do internetu. Pierwsze pobranie około 270 MB."
+
+[tr-tr]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube, TerraMaster NAS'ınızda tek bir kapsayıcıda çalışan bir web posta istemcisidir. Resmi roundcube/roundcubemail kapsayıcı görüntüsünden paketlenmiştir (GPL-3.0-or-later). Bir posta sunucusu değil, istemcidir: kendi IMAP/SMTP posta sunucunuza ihtiyacınız vardır; uygulama veri klasöründeki data/config/mail-server.php içinde ayarlayıp yeniden başlatın. Posta kutusu kullanıcı adınız ve parolanızla oturum açın; önceden kurulu hesap yoktur. Ayarlar ve yerel SQLite veritabanı (geliştiriciler üretim için önermez) uygulama veri klasöründe kalır. Düz HTTP kullanır ve posta kimlik bilgilerinizi işler: yalnızca güvenilir bir LAN'da kullanın, asla internete açmayın. İlk indirme yaklaşık 270 MB."
+
+[ru-ru]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube — веб-клиент почты на вашем NAS TerraMaster в одном контейнере. Упаковано из официального образа контейнера roundcube/roundcubemail (GPL-3.0-or-later). Это клиент, а не почтовый сервер: вам нужен собственный сервер IMAP/SMTP, который задаётся в data/config/mail-server.php в папке данных приложения, затем перезапуск. Входите с именем пользователя и паролем вашего почтового ящика; предустановленной учётной записи нет. Настройки и локальная база SQLite (не рекомендуется разработчиками для продакшена) остаются в папке данных приложения. Работает по незашифрованному HTTP и обрабатывает ваши почтовые учётные данные: только доверенная локальная сеть, никогда не открывайте доступ из интернета. Первая загрузка около 270 МБ."
+
+[pt-pt]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "O Roundcube é um cliente de webmail no seu NAS TerraMaster, num único contentor. Empacotado a partir da imagem de contentor oficial roundcube/roundcubemail (GPL-3.0-or-later). É um cliente, não um servidor de correio: precisa do seu próprio servidor IMAP/SMTP, definido em data/config/mail-server.php na pasta de dados da aplicação, e depois reiniciar. Inicie sessão com o nome de utilizador e a palavra-passe da sua caixa de correio; nenhuma conta vem pré-instalada. As definições e a base de dados SQLite local (não recomendada pelo projeto para produção) ficam na pasta de dados da aplicação. Usa HTTP simples e trata as suas credenciais de correio: apenas numa LAN de confiança, nunca o exponha à Internet. Primeira transferência de cerca de 270 MB."
+
+[cs-cz]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube je webmailový klient na vašem NAS TerraMaster v jediném kontejneru. Zabaleno z oficiálního obrazu kontejneru roundcube/roundcubemail (GPL-3.0-or-later). Je to klient, nikoli poštovní server: potřebujete vlastní server IMAP/SMTP, nastavený v data/config/mail-server.php ve složce dat aplikace, a poté restart. Přihlaste se uživatelským jménem a heslem své poštovní schránky; žádný účet není předinstalován. Nastavení a místní databáze SQLite (vývojáři ji nedoporučují pro produkci) zůstávají ve složce dat aplikace. Používá nešifrované HTTP a zpracovává vaše poštovní přihlašovací údaje: pouze důvěryhodná síť LAN, nikdy jej nevystavujte internetu. První stažení přibližně 270 MB."
+
+[da-dk]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube er en webmailklient på din TerraMaster NAS i en enkelt container. Pakket fra det officielle roundcube/roundcubemail-containerimage (GPL-3.0-or-later). Det er en klient, ikke en mailserver: du skal bruge din egen IMAP/SMTP-mailserver, angivet i data/config/mail-server.php i appens datamappe, og derefter genstarte. Log ind med brugernavn og adgangskode til din postkasse; ingen konto er forudinstalleret. Indstillinger og den lokale SQLite-database (ikke anbefalet af udviklerne til produktion) bliver i appens datamappe. Den bruger ukrypteret HTTP og håndterer dine mailoplysninger: kun på et betroet LAN, udsæt den aldrig for internettet. Første download ca. 270 MB."
+
+[nl-nl]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube is een webmailclient op uw TerraMaster NAS, in één container. Verpakt vanuit de officiële roundcube/roundcubemail-containerimage (GPL-3.0-or-later). Het is een client, geen mailserver: u hebt uw eigen IMAP/SMTP-mailserver nodig, in te stellen in data/config/mail-server.php in de app-datamap, en daarna herstarten. Log in met de gebruikersnaam en het wachtwoord van uw mailbox; er is geen account voorgeïnstalleerd. Instellingen en de lokale SQLite-database (door de makers niet aanbevolen voor productie) blijven in de app-datamap. Het gebruikt onversleutelde HTTP en verwerkt uw mailinloggegevens: alleen op een vertrouwd LAN, stel het nooit bloot aan internet. Eerste download ongeveer 270 MB."
+
+[nb-no]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube er en webmailklient på din TerraMaster NAS i én enkelt container. Pakket fra det offisielle roundcube/roundcubemail-containerbildet (GPL-3.0-or-later). Det er en klient, ikke en e-postserver: du trenger din egen IMAP/SMTP-e-postserver, angitt i data/config/mail-server.php i appens datamappe, og deretter omstart. Logg inn med brukernavn og passord til postkassen din; ingen konto er forhåndsinstallert. Innstillinger og den lokale SQLite-databasen (ikke anbefalt av utviklerne for produksjon) blir i appens datamappe. Den bruker ukryptert HTTP og håndterer e-postlegitimasjonen din: kun på et pålitelig LAN, aldri eksponer den for internett. Første nedlasting ca. 270 MB."
+
+[sv-se]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube är en webmailklient på din TerraMaster NAS i en enda container. Paketerad från den officiella roundcube/roundcubemail-containerbilden (GPL-3.0-or-later). Det är en klient, inte en e-postserver: du behöver din egen IMAP/SMTP-e-postserver, angiven i data/config/mail-server.php i appens datamapp, och sedan omstart. Logga in med användarnamn och lösenord för din brevlåda; inget konto är förinstallerat. Inställningar och den lokala SQLite-databasen (inte rekommenderad av utvecklarna för produktion) stannar i appens datamapp. Den använder okrypterad HTTP och hanterar dina e-postuppgifter: endast på ett betrott LAN, exponera den aldrig mot internet. Första nedladdningen ca 270 MB."
+
+[el-gr]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Το Roundcube είναι ένας πελάτης webmail στο TerraMaster NAS σας, σε ένα μόνο κοντέινερ. Συσκευασμένο από την επίσημη εικόνα κοντέινερ roundcube/roundcubemail (GPL-3.0-or-later). Είναι πελάτης, όχι διακομιστής αλληλογραφίας: χρειάζεστε τον δικό σας διακομιστή IMAP/SMTP, ορισμένο στο data/config/mail-server.php στον φάκελο δεδομένων της εφαρμογής, και στη συνέχεια επανεκκίνηση. Συνδεθείτε με το όνομα χρήστη και τον κωδικό του γραμματοκιβωτίου σας· κανένας λογαριασμός δεν είναι προεγκατεστημένος. Οι ρυθμίσεις και η τοπική βάση SQLite (δεν συνιστάται από τους προγραμματιστές για παραγωγή) παραμένουν στον φάκελο δεδομένων. Χρησιμοποιεί απλό HTTP και χειρίζεται τα διαπιστευτήρια αλληλογραφίας σας: μόνο σε αξιόπιστο LAN, ποτέ μην το εκθέτετε στο διαδίκτυο. Πρώτη λήψη περίπου 270 MB."
+
+[ro-ro]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube este un client de webmail pe NAS-ul dvs. TerraMaster, într-un singur container. Împachetat din imaginea oficială de container roundcube/roundcubemail (GPL-3.0-or-later). Este un client, nu un server de e-mail: aveți nevoie de propriul server IMAP/SMTP, setat în data/config/mail-server.php din folderul de date al aplicației, apoi reporniți. Conectați-vă cu numele de utilizator și parola căsuței poștale; niciun cont nu este preinstalat. Setările și baza de date SQLite locală (nerecomandată de dezvoltatori pentru producție) rămân în folderul de date al aplicației. Folosește HTTP necriptat și gestionează datele dvs. de autentificare la e-mail: doar în LAN de încredere, nu îl expuneți niciodată la internet. Prima descărcare circa 270 MB."
+
+[th-th]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube คือไคลเอนต์เว็บเมลบน TerraMaster NAS ของคุณ ในคอนเทนเนอร์เดียว แพ็กจากอิมเมจคอนเทนเนอร์ทางการ roundcube/roundcubemail (GPL-3.0-or-later) เป็นไคลเอนต์ ไม่ใช่เซิร์ฟเวอร์เมล: คุณต้องมีเซิร์ฟเวอร์ IMAP/SMTP ของตัวเอง ตั้งค่าใน data/config/mail-server.php ในโฟลเดอร์ข้อมูลแอป แล้วเริ่มใหม่ เข้าสู่ระบบด้วยชื่อผู้ใช้และรหัสผ่านกล่องจดหมายของคุณ ไม่มีบัญชีติดตั้งไว้ล่วงหน้า การตั้งค่าและฐานข้อมูล SQLite ในเครื่อง (ต้นทางไม่แนะนำสำหรับงานจริง) อยู่ในโฟลเดอร์ข้อมูลแอป ใช้ HTTP แบบธรรมดาและจัดการข้อมูลรับรองเมลของคุณ: ใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น อย่าเปิดสู่อินเทอร์เน็ต ดาวน์โหลดครั้งแรกประมาณ 270 MB"
+
+[vi-vn]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube là ứng dụng webmail trên NAS TerraMaster của bạn, trong một container duy nhất. Đóng gói từ hình ảnh container chính thức roundcube/roundcubemail (GPL-3.0-or-later). Đây là client, không phải máy chủ thư: bạn cần máy chủ IMAP/SMTP của riêng mình, đặt trong data/config/mail-server.php trong thư mục dữ liệu ứng dụng, rồi khởi động lại. Đăng nhập bằng tên người dùng và mật khẩu hộp thư của bạn; không có tài khoản cài sẵn. Cài đặt và cơ sở dữ liệu SQLite cục bộ (nhà phát triển không khuyến nghị cho sản xuất) nằm trong thư mục dữ liệu ứng dụng. Ứng dụng dùng HTTP thuần và xử lý thông tin đăng nhập thư của bạn: chỉ dùng trong LAN đáng tin cậy, không bao giờ đưa ra internet. Tải xuống lần đầu khoảng 270 MB."
+
+[id-id]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube adalah klien webmail di NAS TerraMaster Anda, dalam satu kontainer. Dikemas dari image kontainer resmi roundcube/roundcubemail (GPL-3.0-or-later). Ini klien, bukan server email: Anda memerlukan server IMAP/SMTP sendiri, diatur di data/config/mail-server.php di folder data aplikasi, lalu mulai ulang. Masuk dengan nama pengguna dan kata sandi kotak surat Anda; tidak ada akun yang terpasang. Pengaturan dan basis data SQLite lokal (tidak direkomendasikan pengembang untuk produksi) tetap di folder data aplikasi. Menggunakan HTTP biasa dan menangani kredensial email Anda: hanya di LAN tepercaya, jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 270 MB."
+
+[ar-sa]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube هو عميل بريد ويب على جهاز TerraMaster NAS الخاص بك، في حاوية واحدة. مُعبأ من صورة الحاوية الرسمية roundcube/roundcubemail (GPL-3.0-or-later). إنه عميل وليس خادم بريد: تحتاج إلى خادم IMAP/SMTP خاص بك، يُضبط في data/config/mail-server.php في مجلد بيانات التطبيق، ثم إعادة التشغيل. سجّل الدخول باسم مستخدم صندوق البريد وكلمة مروره؛ لا يوجد حساب مُثبت مسبقًا. تبقى الإعدادات وقاعدة بيانات SQLite المحلية (لا يوصي بها المطورون للإنتاج) في مجلد بيانات التطبيق. يستخدم HTTP عاديًا ويتعامل مع بيانات اعتماد بريدك: استخدمه فقط على شبكة LAN موثوقة ولا تعرضه أبدًا للإنترنت. التنزيل الأول حوالي 270 MB."
+
+[he-il]
+name = "Roundcube"
+auth = "__PUBLISHER__"
+descript = "Roundcube הוא לקוח דואר אינטרנטי ב-NAS TerraMaster שלך, במכולה אחת. ארוז מתמונת המכולה הרשמית roundcube/roundcubemail (GPL-3.0-or-later). זהו לקוח, לא שרת דואר: אתה צריך שרת IMAP/SMTP משלך, המוגדר ב-data/config/mail-server.php בתיקיית נתוני האפליקציה, ואז הפעלה מחדש. התחבר עם שם המשתמש והסיסמה של תיבת הדואר שלך; אין חשבון מותקן מראש. ההגדרות ומסד הנתונים המקומי SQLite (לא מומלץ על ידי המפתחים לייצור) נשארים בתיקיית נתוני האפליקציה. הוא משתמש ב-HTTP רגיל ומטפל בפרטי הדואר שלך: רק ברשת LAN מהימנה, לעולם אל תחשוף אותו לאינטרנט. הורדה ראשונה כ-270 MB."
+
